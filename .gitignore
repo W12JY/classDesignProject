@@ -1,0 +1,18 @@
+# ===== 大体积资源：不进 Git，改用网盘 / GitHub Release 分发 =====
+# 环境包（约 4.2 GB）
+项目文件/环境配置/
+# 训练数据、视频、database.db、sparse 文本备份（约 3 GB）
+项目文件/训练test/
+videos/
+*.mp4
+*.tar.gz
+*.zip
+database.db
+*.bak
+~$*
+
+# ===== Python / 系统临时文件 =====
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

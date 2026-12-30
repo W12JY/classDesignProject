@@ -1,0 +1,11 @@
+# Large binary assets (distribute via GitHub Releases or Git LFS)
+*.tar.gz
+环境配置/*.zip
+训练/**/database.db
+训练/**/mapper.log
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
