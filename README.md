@@ -84,7 +84,7 @@
 
 ## 大文件说明
 
-为满足 GitHub 仓库体积限制，以下大体积文件**未随仓库提交**，请通过网盘获取（链接待补充）：
+为满足 GitHub 仓库体积限制，以下大体积文件**未随仓库提交**，请通过网盘获取（百度网盘：https://pan.baidu.com/s/1-bqDFSrfOsGeyHIh5cd3DA?pwd=fkna 提取码：fkna（内含 `环境配置/` 与 `训练test/` 两个目录，约 6.8 GB））：
 
 - `项目文件/环境配置/`：`gs311_env.tar.gz`（3.07 GB）、`slam_backup.tar.gz`（949 MB）、`COLMAP-Windows-CUDA-portable.zip`（141 MB）
 - `项目文件/训练test/`：训练数据（900 张图像、`database.db`、`sparse`）、原始视频与半屋模型
