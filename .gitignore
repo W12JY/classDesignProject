@@ -16,3 +16,6 @@ __pycache__/
 *.py[cod]
 .DS_Store
 Thumbs.db
+
+# 答辩演示视频（压缩版约 13 MB，体积在 GitHub 限制内，允许入库）
+!DOC/PPT展示.mp4
